@@ -4,6 +4,6 @@
  */
 public class HelloWorld {
   public static void main(String[] args) {
-    System.out.println("Hello, updating the jenkins for newly created pipe line"); 
+    System.out.println("Hello Ranjith, Happy cristmas and happy new year"); 
   }
 }
